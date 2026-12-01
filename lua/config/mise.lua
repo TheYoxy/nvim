@@ -9,4 +9,5 @@ return function(bufnr)
     or filepath:match("/%.config/mise/mise%.toml$") ~= nil
     or filepath:match("/%.config/mise/mise%.local%.toml$") ~= nil
     or filepath:match("/%.?mise/conf%.d/[^/]+%.toml$") ~= nil
+    or filepath:match("/%.?mise/templates/[^/]+%.toml$") ~= nil
 end
