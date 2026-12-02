@@ -1,16 +1,4 @@
 return {
-  -- copilot-language-server
-  {
-    "neovim/nvim-lspconfig",
-    opts = function(_, opts)
-      local sk = LazyVim.opts("sidekick.nvim") ---@type sidekick.Config|{}
-      if vim.tbl_get(sk, "nes", "enabled") ~= false then
-        opts.servers = opts.servers or {}
-        opts.servers.copilot = opts.servers.copilot or {}
-      end
-    end,
-  },
-
   -- lualine
   {
     "nvim-lualine/lualine.nvim",
@@ -21,7 +9,6 @@ return {
         Error = { " ", "DiagnosticError" },
         Inactive = { " ", "MsgArea" },
         Warning = { " ", "DiagnosticWarn" },
-        Normal = { LazyVim.config.icons.kinds.Copilot, "Special" },
       }
       table.insert(opts.sections.lualine_x, 2, {
         function()
