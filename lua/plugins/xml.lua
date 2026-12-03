@@ -7,7 +7,16 @@ return {
     --- @type lspconfig.Config
     opts = {
       servers = {
-        lemminx = {},
+        ---@type lspconfig.settings.lemminx
+        lemminx = {
+          settings = {
+            xml = {
+              server = {
+                workDir = "~/.cache/lemminx",
+              },
+            },
+          },
+        },
       },
     },
   },
