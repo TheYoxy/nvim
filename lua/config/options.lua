@@ -69,7 +69,8 @@ end
 -- vim.g.root_spec = { "lsp", { ".git", "lua" }, { "package.json", "tsconfig.json" }, "cwd" }
 vim.g.root_spec = { ".git", ".obsidian", "cwd" }
 vim.opt.laststatus = 3
-vim.opt.so = 999 -- Lines of context
+vim.opt.scrolloff = 999 -- Lines of context
+vim.opt.scrolloffpad = 1 -- Allow scrolling beyond the end
 -- vim.opt.ss = 1 -- Columns of context
 -- vim.opt.siso = 0 -- Columns of context
 vim.o.numberwidth = 1
