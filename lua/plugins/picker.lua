@@ -68,6 +68,7 @@ return {
       },
       grep = {
         smart_case = true,
+        classify_definitions = "classify",
       },
       -- Highlight groups
       hl = {
